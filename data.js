@@ -3,7 +3,7 @@
 window.CC = {
   updated: '2026-12-20',
   /* Google Apps Script web-app URL (see backend/SETUP.md). */
-  api: '',
+  api: 'https://script.google.com/macros/s/AKfycbzqMASWOHbtRSYMDZUfv8WHLV6RWPwkTd2WmBiiFFQtZDY0h2c_KHLRcOrhz7ituoUJOA/exec',
   company: {
     name: 'Noyanlar Group',
     tag: 'Noyanlar Group of Companies · застройщик Северного Кипра с 50-летней историей',
