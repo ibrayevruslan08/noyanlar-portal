@@ -1,0 +1,1422 @@
+{
+"oc": [
+{
+"id": "ST",
+"label": "",
+"blk": "",
+"t": "st",
+"rooms": "Студия",
+"floor": "Блоки A–D",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "11",
+"label": "",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "Блоки A–D",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21",
+"label": "",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "Блоки A–D",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PH",
+"label": "",
+"blk": "",
+"t": "ph",
+"rooms": "Пентхаус",
+"floor": "Верхние этажи",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"ol": [
+{
+"id": "11-50",
+"label": "50 м²",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "",
+"gross": 50,
+"ter": 11,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "11-54",
+"label": "54 м²",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "",
+"gross": 54,
+"ter": 6,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "11-58",
+"label": "58 м²",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "",
+"gross": 58,
+"ter": 11,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21-58",
+"label": "58 м²",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "",
+"gross": 58,
+"ter": 6,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21-66",
+"label": "66 м²",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "",
+"gross": 66,
+"ter": 6.5,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21-70",
+"label": "70 м²",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "",
+"gross": 70,
+"ter": 15.5,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21-78",
+"label": "78 м²",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "",
+"gross": 78,
+"ter": 6.5,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "31-66",
+"label": "66 м²",
+"blk": "",
+"t": "a31",
+"rooms": "3+1",
+"floor": "",
+"gross": 66,
+"ter": 5.5,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "31-75",
+"label": "75 м²",
+"blk": "",
+"t": "a31",
+"rooms": "3+1",
+"floor": "",
+"gross": 75,
+"ter": 5,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "31-104",
+"label": "104 м²",
+"blk": "",
+"t": "a31",
+"rooms": "3+1",
+"floor": "",
+"gross": 104,
+"ter": 6,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PH21-78",
+"label": "2+1 · 78 м²",
+"blk": "",
+"t": "ph",
+"rooms": "2+1",
+"floor": "Последний этаж с террасой",
+"gross": 78,
+"ter": 54,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PH21-81",
+"label": "2+1 · 81 м²",
+"blk": "",
+"t": "ph",
+"rooms": "2+1",
+"floor": "Последний этаж с террасой",
+"gross": 81,
+"ter": 91,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PH21-84",
+"label": "2+1 · 84 м²",
+"blk": "",
+"t": "ph",
+"rooms": "2+1",
+"floor": "Последний этаж с террасой",
+"gross": 84,
+"ter": 43.5,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PH21-93",
+"label": "2+1 · 93 м²",
+"blk": "",
+"t": "ph",
+"rooms": "2+1",
+"floor": "Последний этаж с террасой",
+"gross": 93,
+"ter": 91,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PH31-150",
+"label": "3+1 · 150 м²",
+"blk": "",
+"t": "ph",
+"rooms": "3+1",
+"floor": "Последний этаж с террасой",
+"gross": 150,
+"ter": 91.6,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"lp": [
+{
+"id": "DIMORA",
+"label": "",
+"blk": "",
+"t": "dm",
+"rooms": "4+1",
+"floor": "Отдельная вилла с бассейном, 1 этаж 108 м²",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "CASA-DUO",
+"label": "",
+"blk": "",
+"t": "cd",
+"rooms": "3+1",
+"floor": "Полуотдельный триплекс",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "STANZA-31",
+"label": "3+1",
+"blk": "",
+"t": "st",
+"rooms": "3+1",
+"floor": "1–2 этаж",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "STANZA-21",
+"label": "2+1",
+"blk": "",
+"t": "st",
+"rooms": "2+1",
+"floor": "3–4 этаж",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "STANZA-PH",
+"label": "",
+"blk": "",
+"t": "sph",
+"rooms": "1+1",
+"floor": "5 этаж",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "BREZZA-31",
+"label": "3+1",
+"blk": "",
+"t": "bz",
+"rooms": "3+1",
+"floor": "4-этажный дом",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "BREZZA-21",
+"label": "2+1",
+"blk": "",
+"t": "bz",
+"rooms": "2+1",
+"floor": "4-этажный дом",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"sm": [
+{
+"id": "VILLA",
+"label": "",
+"blk": "",
+"t": "v4",
+"rooms": "4+1",
+"floor": "Цоколь, 1 этаж, антресоль, 2 этаж, крыша",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"f3": [
+{
+"id": "ST",
+"label": "",
+"blk": "",
+"t": "ts",
+"rooms": "Студия",
+"floor": "Sea Breeze, Sea Stone",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "LOFT",
+"label": "",
+"blk": "",
+"t": "lf",
+"rooms": "1+1",
+"floor": "",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "11",
+"label": "",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "Sea Storm, Sea Breeze, Sea Stone",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21",
+"label": "",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "Sea Swan, Sea Star",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"sb": [
+{
+"id": "ST",
+"label": "",
+"blk": "",
+"t": "st",
+"rooms": "Студия",
+"floor": "",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "ST-PH",
+"label": "",
+"blk": "",
+"t": "sph",
+"rooms": "Студия",
+"floor": "Последний этаж",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"br": [
+{
+"id": "11",
+"label": "",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "Блоки Pacific A, Azure C1–C3, Artic D",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21",
+"label": "",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "Блоки Pacific A, Azure C1–C3, Artic D",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "31",
+"label": "",
+"blk": "",
+"t": "a31",
+"rooms": "3+1",
+"floor": "Блоки Pacific A, Azure C1–C3, Artic D",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PH",
+"label": "",
+"blk": "",
+"t": "ph",
+"rooms": "Пентхаус",
+"floor": "Pacific A, Artic D",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"sd": [
+{
+"id": "11",
+"label": "63 м²",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "Блоки East и West",
+"gross": 63,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21",
+"label": "75 м²",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "Блоки East и West",
+"gross": 75,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21-LOFT",
+"label": "75 м²",
+"blk": "",
+"t": "l21",
+"rooms": "2+1",
+"floor": "Блоки East и West, верхний уровень",
+"gross": 75,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"au": [
+{
+"id": "21-A",
+"label": "тип A",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "1 этаж",
+"gross": 105,
+"net": 85,
+"ter": 23,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "21-B",
+"label": "тип B",
+"blk": "",
+"t": "a21",
+"rooms": "2+1",
+"floor": "1 этаж",
+"gross": 105,
+"net": 81,
+"ter": 15,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "11-C",
+"label": "тип C",
+"blk": "",
+"t": "a11",
+"rooms": "1+1",
+"floor": "1 этаж",
+"gross": 55,
+"net": 47,
+"ter": 15,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "12-A",
+"label": "тип A",
+"blk": "",
+"t": "l12",
+"rooms": "1+2",
+"floor": "2 этаж и антресоль",
+"gross": 115,
+"net": 87,
+"ter": 19,
+"roof": 29,
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "12-B",
+"label": "тип B",
+"blk": "",
+"t": "l12",
+"rooms": "1+2",
+"floor": "2 этаж и антресоль",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "12-C",
+"label": "тип C",
+"blk": "",
+"t": "l12",
+"rooms": "1+2",
+"floor": "2 этаж и антресоль",
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+],
+"rd": [
+{
+"id": "AT-A-38",
+"label": "Блок A · № 38",
+"blk": "A",
+"t": "at",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-angel-towers-a-blok-a-38-1",
+"rd-angel-towers-a-blok-a-38-2",
+"rd-angel-towers-a-blok-a-38-3"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "AT-A-43",
+"label": "Блок A · № 43",
+"blk": "A",
+"t": "at",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-angel-towers-a-blok-a-43-2",
+"rd-angel-towers-a-blok-a-43-3",
+"rd-angel-towers-a-blok-a-43-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "AT-B-55",
+"label": "Блок B · № 55",
+"blk": "B",
+"t": "at",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-angel-towers-b-blok-55-2",
+"rd-angel-towers-b-blok-55-3",
+"rd-angel-towers-b-blok-55-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PR-I-29",
+"label": "Блок I · № 29",
+"blk": "I",
+"t": "pr",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-park-residence-i-blok-no-29-1",
+"rd-park-residence-i-blok-no-29-2",
+"rd-park-residence-i-blok-no-29-3"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PR-I-31",
+"label": "Блок I · № 31",
+"blk": "I",
+"t": "pr",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-park-residence-i-blok-no-31-2",
+"rd-park-residence-i-blok-no-31-3",
+"rd-park-residence-i-blok-no-31-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "PR-K-27",
+"label": "Блок K · № 27",
+"blk": "K",
+"t": "pr",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-park-residence-k-blok-no-27-1",
+"rd-park-residence-k-blok-no-27-2",
+"rd-park-residence-k-blok-no-27-3"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-152",
+"label": "Poseidon A · A-152",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-152-2",
+"rd-royal-life-photos-poseidon-a-a-152-3",
+"rd-royal-life-photos-poseidon-a-a-152-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-153",
+"label": "Poseidon A · A-153",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-153-2",
+"rd-royal-life-photos-poseidon-a-a-153-3",
+"rd-royal-life-photos-poseidon-a-a-153-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-154",
+"label": "Poseidon A · A-154",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-154-2",
+"rd-royal-life-photos-poseidon-a-a-154-3",
+"rd-royal-life-photos-poseidon-a-a-154-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-170",
+"label": "Poseidon A · A-170",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-170-2",
+"rd-royal-life-photos-poseidon-a-a-170-3",
+"rd-royal-life-photos-poseidon-a-a-170-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-185",
+"label": "Poseidon A · A-185",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-185-2",
+"rd-royal-life-photos-poseidon-a-a-185-3",
+"rd-royal-life-photos-poseidon-a-a-185-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-186",
+"label": "Poseidon A · A-186",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-186-2",
+"rd-royal-life-photos-poseidon-a-a-186-3",
+"rd-royal-life-photos-poseidon-a-a-186-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-194",
+"label": "Poseidon A · A-194",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-194-2",
+"rd-royal-life-photos-poseidon-a-a-194-3",
+"rd-royal-life-photos-poseidon-a-a-194-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-198",
+"label": "Poseidon A · A-198",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-198-2",
+"rd-royal-life-photos-poseidon-a-a-198-3",
+"rd-royal-life-photos-poseidon-a-a-198-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-215",
+"label": "Poseidon A · A-215",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-215-2",
+"rd-royal-life-photos-poseidon-a-a-215-3",
+"rd-royal-life-photos-poseidon-a-a-215-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-217",
+"label": "Poseidon A · A-217",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-217-2",
+"rd-royal-life-photos-poseidon-a-a-217-3",
+"rd-royal-life-photos-poseidon-a-a-217-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-220",
+"label": "Poseidon A · A-220",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-220-2",
+"rd-royal-life-photos-poseidon-a-a-220-3",
+"rd-royal-life-photos-poseidon-a-a-220-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-226",
+"label": "Poseidon A · A-226",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-226-2",
+"rd-royal-life-photos-poseidon-a-a-226-3",
+"rd-royal-life-photos-poseidon-a-a-226-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-229",
+"label": "Poseidon A · A-229",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-229-2",
+"rd-royal-life-photos-poseidon-a-a-229-3",
+"rd-royal-life-photos-poseidon-a-a-229-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-231",
+"label": "Poseidon A · A-231",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-231-2",
+"rd-royal-life-photos-poseidon-a-a-231-3",
+"rd-royal-life-photos-poseidon-a-a-231-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-232",
+"label": "Poseidon A · A-232",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-232-2",
+"rd-royal-life-photos-poseidon-a-a-232-3",
+"rd-royal-life-photos-poseidon-a-a-232-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-233",
+"label": "Poseidon A · A-233",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-233-2",
+"rd-royal-life-photos-poseidon-a-a-233-3",
+"rd-royal-life-photos-poseidon-a-a-233-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-234",
+"label": "Poseidon A · A-234",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-234-2",
+"rd-royal-life-photos-poseidon-a-a-234-3",
+"rd-royal-life-photos-poseidon-a-a-234-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONA-A-241",
+"label": "Poseidon A · A-241",
+"blk": "Poseidon A",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-a-a-241-2",
+"rd-royal-life-photos-poseidon-a-a-241-3",
+"rd-royal-life-photos-poseidon-a-a-241-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-62",
+"label": "Poseidon B · B-62",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-b-62-2",
+"rd-royal-life-photos-poseidon-b-b-62-3",
+"rd-royal-life-photos-poseidon-b-b-62-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-86",
+"label": "Poseidon B · B-86",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-b-86-2",
+"rd-royal-life-photos-poseidon-b-b-86-3",
+"rd-royal-life-photos-poseidon-b-b-86-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-102",
+"label": "Poseidon B · B-102",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-b-102-2",
+"rd-royal-life-photos-poseidon-b-b-102-3",
+"rd-royal-life-photos-poseidon-b-b-102-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-161",
+"label": "Poseidon B · B-161",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-b-161-2",
+"rd-royal-life-photos-poseidon-b-b-161-3",
+"rd-royal-life-photos-poseidon-b-b-161-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-170",
+"label": "Poseidon B · B-170",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-b-170-2",
+"rd-royal-life-photos-poseidon-b-b-170-3",
+"rd-royal-life-photos-poseidon-b-b-170-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-71",
+"label": "Poseidon B · B-71",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-71-2",
+"rd-royal-life-photos-poseidon-b-pos-b-71-3",
+"rd-royal-life-photos-poseidon-b-pos-b-71-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-113",
+"label": "Poseidon B · B-113",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-113-2",
+"rd-royal-life-photos-poseidon-b-pos-b-113-3",
+"rd-royal-life-photos-poseidon-b-pos-b-113-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-114",
+"label": "Poseidon B · B-114",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-114-2",
+"rd-royal-life-photos-poseidon-b-pos-b-114-3",
+"rd-royal-life-photos-poseidon-b-pos-b-114-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-133",
+"label": "Poseidon B · B-133",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-133-2",
+"rd-royal-life-photos-poseidon-b-pos-b-133-3",
+"rd-royal-life-photos-poseidon-b-pos-b-133-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-141",
+"label": "Poseidon B · B-141",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-141-2",
+"rd-royal-life-photos-poseidon-b-pos-b-141-3",
+"rd-royal-life-photos-poseidon-b-pos-b-141-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-142",
+"label": "Poseidon B · B-142",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-142-2",
+"rd-royal-life-photos-poseidon-b-pos-b-142-3",
+"rd-royal-life-photos-poseidon-b-pos-b-142-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-143",
+"label": "Poseidon B · B-143",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-143-2",
+"rd-royal-life-photos-poseidon-b-pos-b-143-3",
+"rd-royal-life-photos-poseidon-b-pos-b-143-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-144",
+"label": "Poseidon B · B-144",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-144-2",
+"rd-royal-life-photos-poseidon-b-pos-b-144-3",
+"rd-royal-life-photos-poseidon-b-pos-b-144-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-155",
+"label": "Poseidon B · B-155",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-155-2",
+"rd-royal-life-photos-poseidon-b-pos-b-155-3",
+"rd-royal-life-photos-poseidon-b-pos-b-155-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-156",
+"label": "Poseidon B · B-156",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-156-2",
+"rd-royal-life-photos-poseidon-b-pos-b-156-3",
+"rd-royal-life-photos-poseidon-b-pos-b-156-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-157",
+"label": "Poseidon B · B-157",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-157-2",
+"rd-royal-life-photos-poseidon-b-pos-b-157-3",
+"rd-royal-life-photos-poseidon-b-pos-b-157-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-158",
+"label": "Poseidon B · B-158",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-158-2",
+"rd-royal-life-photos-poseidon-b-pos-b-158-3",
+"rd-royal-life-photos-poseidon-b-pos-b-158-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-169",
+"label": "Poseidon B · B-169",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-169-2",
+"rd-royal-life-photos-poseidon-b-pos-b-169-3",
+"rd-royal-life-photos-poseidon-b-pos-b-169-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-172",
+"label": "Poseidon B · B-172",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-172-2",
+"rd-royal-life-photos-poseidon-b-pos-b-172-3",
+"rd-royal-life-photos-poseidon-b-pos-b-172-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-175",
+"label": "Poseidon B · B-175",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-175-2",
+"rd-royal-life-photos-poseidon-b-pos-b-175-3",
+"rd-royal-life-photos-poseidon-b-pos-b-175-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-184",
+"label": "Poseidon B · B-184",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-184-2",
+"rd-royal-life-photos-poseidon-b-pos-b-184-3",
+"rd-royal-life-photos-poseidon-b-pos-b-184-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RL-POSEIDONB-B-186",
+"label": "Poseidon B · B-186",
+"blk": "Poseidon B",
+"t": "rl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-life-photos-poseidon-b-pos-b-186-2",
+"rd-royal-life-photos-poseidon-b-pos-b-186-3",
+"rd-royal-life-photos-poseidon-b-pos-b-186-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RP-43",
+"label": "№ 43",
+"blk": "",
+"t": "rp",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-point-no-43-2",
+"rd-royal-point-no-43-3",
+"rd-royal-point-no-43-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RP-45",
+"label": "№ 45",
+"blk": "",
+"t": "rp",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-point-no-45-2",
+"rd-royal-point-no-45-3",
+"rd-royal-point-no-45-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RE-GARNET2-50",
+"label": "Garnet 2 · № 50",
+"blk": "Garnet 2",
+"t": "re",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-sun-elite-garnet-2-no-50-2",
+"rd-royal-sun-elite-garnet-2-no-50-3",
+"rd-royal-sun-elite-garnet-2-no-50-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "RR-ROYALSUNRIVER-5-41",
+"label": "Royal Sun River · 5-41",
+"blk": "Royal Sun River",
+"t": "rr",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-royal-sun-royal-sun-river-5-41-2",
+"rd-royal-sun-royal-sun-river-5-41-3",
+"rd-royal-sun-royal-sun-river-5-41-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "SL-SEASHELL-5-26",
+"label": "Sea Shell · 5-26",
+"blk": "Sea Shell",
+"t": "sl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-sea-life-plus-sea-shell-5-26-1",
+"rd-sea-life-plus-sea-shell-5-26-2",
+"rd-sea-life-plus-sea-shell-5-26-3"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "SL-SEAVIEW-5-17",
+"label": "Sea View · 5-17",
+"blk": "Sea View",
+"t": "sl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-sea-life-plus-sea-view-5-17-2",
+"rd-sea-life-plus-sea-view-5-17-3",
+"rd-sea-life-plus-sea-view-5-17-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+},
+{
+"id": "SL-SEAVIEW-5-21",
+"label": "Sea View · 5-21",
+"blk": "Sea View",
+"t": "sl",
+"rooms": "",
+"floor": "",
+"photos": [
+"rd-sea-life-plus-sea-view-5-21-2",
+"rd-sea-life-plus-sea-view-5-21-3",
+"rd-sea-life-plus-sea-view-5-21-1"
+],
+"st": "a",
+"price": null,
+"upd": "2026-12-20"
+}
+]
+}
