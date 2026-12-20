@@ -20,7 +20,7 @@
   }
   const MISS = new Set();
   let lang = 'ru';
-  try {lang = localStorage.getItem('ny-lang') || (navigator.language || 'ru').slice(0, 2)} catch (e) {}
+  try {lang = localStorage.getItem('ny-lang') || 'ru'} catch (e) {}
   if (!LANGS.some(l => l[0] === lang)) lang = 'ru';
 
   function tpl(s){const nums = []; const k = s.replace(NUM, m => '{' + (nums.push(m) - 1) + '}'); return [k, nums]}
