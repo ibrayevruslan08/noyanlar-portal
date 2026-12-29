@@ -2,6 +2,7 @@
 const {chromium} = require('playwright'); const fs = require('fs'), path = require('path');
 const B = process.env.BASE || 'http://localhost:8766/', API = process.env.API || 'http://localhost:8790/', OUT = process.env.OUT || '/tmp/shots';
 const ADMIN = (fs.readFileSync(path.join(__dirname, '..', 'backend', 'Code.gs'), 'utf8').match(/ADMIN_PASSWORD = '([^']*)'/) || [])[1];
+const LOGIN = fs.readFileSync(path.join(__dirname, '..', 'backend', 'Code.gs'), 'utf8').match(/ADMIN_LOGIN = '([^']*)'/)[1];
 const data = fs.readFileSync(path.join(__dirname, '..', 'data.js'), 'utf8').replace(/api: *'[^']*'/, "api: '" + API + "'");
 (async () => {
   const b = await chromium.launch(); const errs = [];
@@ -31,7 +32,7 @@ const data = fs.readFileSync(path.join(__dirname, '..', 'data.js'), 'utf8').repl
   const C = await mk(); await C.goto(B + '#/login'); await C.waitForTimeout(300); await C.fill('[name=phone]', '+90 533 000 00 00'); await C.fill('[name=pass]', 'abcdef'); await C.click('#authf button.gold'); await C.waitForTimeout(800); ok((await C.textContent('#autherr')).includes('не найден'), 'unknown phone: ' + await C.textContent('#autherr'));
   // KP on A + WhatsApp share (Web Share with PDF)
   // manager sets a price first; agents see it after reload
-  await Ad.goto(B + '#/admin'); await Ad.waitForTimeout(300); await Ad.fill('[name=key]', ADMIN); await Ad.click('#admf button.gold'); await Ad.waitForTimeout(900);
+  await Ad.goto(B + '#/admin'); await Ad.waitForTimeout(300); await Ad.fill('[name=login]', LOGIN); await Ad.fill('[name=key]', ADMIN); await Ad.click('#admf button.gold'); await Ad.waitForTimeout(900);
   await Ad.click('[data-act=atab][data-k=units]'); await Ad.click('[data-act=aproj][data-p=oc]'); await Ad.waitForTimeout(300);
   await Ad.fill('[data-aprice="oc:11"]', '165000'); await Ad.press('[data-aprice="oc:11"]', 'Tab'); await Ad.waitForTimeout(900);
   ok((await Ad.inputValue('[data-aprice="oc:11"]')) === '165000', 'admin sets price');
@@ -45,8 +46,10 @@ const data = fs.readFileSync(path.join(__dirname, '..', 'data.js'), 'utf8').repl
   // KP visible on device B
   await Bp.goto(B + '#/offers'); await Bp.reload(); await Bp.waitForTimeout(1500); ok((await Bp.$$eval('.oc', x => x.length)) >= 1, 'KP synced to second device: ' + await Bp.$$eval('.oc', x => x.length));
   // admin
-  await Ad.click('[data-act=aout]'); await Ad.waitForTimeout(300); await Ad.fill('[name=key]', 'bad'); await Ad.click('#admf button.gold'); await Ad.waitForTimeout(700); ok((await Ad.textContent('.err')).includes('Неверный'), 'admin wrong password');
-  await Ad.fill('[name=key]', ADMIN); await Ad.click('#admf button.gold'); await Ad.waitForTimeout(900);
+  await Ad.click('[data-act=aout]'); await Ad.waitForTimeout(300); await Ad.fill('[name=login]', LOGIN); await Ad.fill('[name=key]', 'bad'); await Ad.click('#admf button.gold'); await Ad.waitForTimeout(700); ok((await Ad.textContent('.err')).includes('Неверный'), 'admin wrong password');
+  ok((await Ad.inputValue('[name=login]')) === LOGIN && !(await Ad.inputValue('[name=key]')), 'the login stays after a mistake, the password is cleared');
+  await Ad.fill('[name=login]', 'nobody'); await Ad.fill('[name=key]', ADMIN); await Ad.click('#admf button.gold'); await Ad.waitForTimeout(700); ok((await Ad.textContent('.err')).includes('Неверный логин'), 'the right password with another login is refused');
+  await Ad.fill('[name=login]', ' ' + LOGIN + ' '); await Ad.fill('[name=key]', ADMIN); await Ad.click('#admf button.gold'); await Ad.waitForTimeout(900);
   const t = await Ad.textContent('main'); ok(t.includes('Aliya Almas') && t.includes('aliya@example.com') && t.includes('+77758987677'), 'admin sees agent with phone and email');
   ok((await Ad.textContent('.adm-k div:nth-child(3) b')) !== '0', 'admin KP count ' + await Ad.textContent('.adm-k div:nth-child(3) b'));
   await Ad.screenshot({path:OUT + '/adm-agents.png'});
